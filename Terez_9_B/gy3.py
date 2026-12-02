@@ -1,0 +1,5 @@
+print("a=?")
+a =float(input())
+print("b=?")
+b =float(input())
+print("S=" , a+b)
